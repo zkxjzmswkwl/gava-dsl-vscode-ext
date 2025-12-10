@@ -1,0 +1,46 @@
+{
+  "scopeName": "source.gava",
+  "patterns": [
+    {
+      "include": "#gava-class-decl"
+    },
+    {
+      "include": "#gava-method-decl"
+    },
+    {
+      "include": "source.go"
+    }
+  ],
+  "repository": {
+    "gava-class-decl": {
+      "patterns": [
+        {
+          "match": "\\b(class)\\s+([A-Za-z_][A-Za-z0-9_]*)",
+          "captures": {
+            "1": {
+              "name": "keyword.type.go"
+            },
+            "2": {
+              "name": "entity.name.type.go"
+            }
+          }
+        }
+      ]
+    },
+    "gava-method-decl": {
+      "patterns": [
+        {
+          "match": "\\b(method)\\s+([A-Za-z_][A-Za-z0-9_]*)",
+          "captures": {
+            "1": {
+              "name": "keyword.function.go"
+            },
+            "2": {
+              "name": "entity.name.function.go"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
